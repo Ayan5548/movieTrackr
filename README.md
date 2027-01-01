@@ -1,4 +1,4 @@
 # movieTrackr
 movie tracking app
 
-I changed something
+Track,rate,review your favorite movies on the go
